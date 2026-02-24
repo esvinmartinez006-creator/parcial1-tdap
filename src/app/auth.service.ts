@@ -6,13 +6,8 @@ import { of } from 'rxjs';
 })
 export class AuthService {
 
-  constructor() { }
-
   login(username: string, password: string) {
-    if (username === 'admin' && password === '1234') {
-      return of({ success: true });
-    }
-    return of({ success: false });
+    return of({ success: true });
   }
 
 }

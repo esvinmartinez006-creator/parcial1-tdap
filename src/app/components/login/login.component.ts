@@ -14,7 +14,11 @@ export class LoginComponent {
 
   login() {
     this.authService.login('admin', '1234')
-      .subscribe((res: any) => console.log(res));
+      .subscribe((response: any) => {
+        if (response.success) {
+          console.log('Login correcto');
+        }
+      });
   }
 
 }
