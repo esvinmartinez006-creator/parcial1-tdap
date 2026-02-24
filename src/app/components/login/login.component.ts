@@ -1,4 +1,5 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
+import { AuthService } from '../../auth.service';
 
 @Component({
   selector: 'app-login',
@@ -13,7 +14,7 @@ export class LoginComponent {
 
   login() {
     this.authService.login('admin', '1234')
-      .subscribe(res => console.log(res));
+      .subscribe((res: any) => console.log(res));
   }
 
 }
